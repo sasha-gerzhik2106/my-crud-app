@@ -1,0 +1,39 @@
+header {
+  width: 100%;
+  background-color: #2196f3;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between; /* элементы слева и справа */
+  align-items: center;
+  padding: 0 16px;
+  height: 64px;
+  box-sizing: border-box;
+  color: white;
+  z-index: 1000;
+}
+
+header .left {
+  display: flex;
+  align-items: center;
+}
+
+header .menu-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  margin-right: 16px;
+  cursor: pointer;
+}
+
+header .title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+header .right {
+  display: flex;
+  align-items: center;
+}
